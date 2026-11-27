@@ -1,6 +1,8 @@
 from fastapi import FastAPI, WebSocket, WebSocketDisconnect
 from fastapi.responses import HTMLResponse
 
+import utils.transport
+import utils.session
 app = FastAPI()
 
 html = """

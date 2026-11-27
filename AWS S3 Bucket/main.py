@@ -2,6 +2,8 @@ import cloudinary
 import cloudinary.uploader
 from cloudinary.utils import cloudinary_url
 
+import utils.transport
+import utils.session
 # Configuration       
 cloudinary.config( 
     cloud_name = "qjekidaj", 
